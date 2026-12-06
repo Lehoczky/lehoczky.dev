@@ -63,9 +63,6 @@ importers:
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@typescript-eslint/parser':
-        specifier: ^8.74.0
-        version: 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@6.0.3)
       astro-seo-schema:
         specifier: ^7.0.2
         version: 7.0.2(astro@7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(schema-dts@1.1.5)

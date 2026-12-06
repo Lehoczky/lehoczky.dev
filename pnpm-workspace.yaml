@@ -1,0 +1,4 @@
+hoistPattern:
+  - "*eslint*"
+publicHoistPattern:
+  - "*eslint*"
