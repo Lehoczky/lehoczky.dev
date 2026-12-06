@@ -9,5 +9,5 @@ export default [
       tsconfigRootDir: import.meta.dirname,
     },
   }),
-  ...astro.configs["flat/recommended"],
+  ...astro.configs.recommended,
 ]
